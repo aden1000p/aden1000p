@@ -112,6 +112,12 @@ Aplikasi web untuk memprediksi nilai ujian SNBP dan SNBT menggunakan machine lea
 
 ---
 
+## 🎓 certification
+
+Webinar Public SPeaking Master Your Voice Batch 281 : 
+
+---
+
 ## 🎓 Learning & Development
 
 Saya terus mengembangkan skill di area:
